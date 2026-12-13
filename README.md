@@ -19,8 +19,8 @@
      GIF banners stay as centered single images.
      Ch3 screenshot filenames are GUESSES (Ch2 pattern) — verify.
      GIFs (anim.gif colour gameplay, bwanim.gif b/w Trilogy title) live in
-     the Trilogy project, NOT pushed yet — push, then fix the 2 URLs (they
-     currently point at ngpc-r-type-ch1-star-rise/media/ as a placeholder).
+     ngpc-rtype-trilogy/screenshots/{animated,bw}/. The ?v=2 on each URL
+     busts GitHub's image-proxy cache; bump it if a GIF is replaced.
      WHEN THE DOMAIN IS LIVE, enable:
        🌐 [sonotkansai.com](https://www.sonotkansai.com) · ✉️ steven@sonotkansai.com
 -->
@@ -107,7 +107,7 @@ Okay, it's FROGGER, just I couldn't make a decision. There are three ROMs in the
 I grew up in a pool hall, which didn't have a lot of games to choose from, I use to play BLUE PRINT all the time.
 <table>
 <tr>
-<td><img src="https://github.com/underscore42/ngpc-blueprint/blob/main/screenshots/blueprint-0000.png" width="150"></td>
+<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-blueprint/main/screenshots/blueprint-0000.png" width="150"></td>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-blueprint/main/screenshots/blueprint-0001.png" width="150"></td>
 </tr>
 <tr>
@@ -167,12 +167,13 @@ a pineapple blows the leaves clear for a moment. Same penguin, wrong hemisphere.
 <td><img src="https://raw.githubusercontent.com/underscore42/pengu2-okinawa-yume/main/screenshots/pengu2-0005.png" width="150"></td>
 </tr>
 </table>
+
 ---
 
 ## Shoot'em Ups
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/underscore42/ngpc-r-type-ch1-star-rise/main/media/anim.gif" alt="R-Type Neo gameplay" width="160">
+  <img src="https://raw.githubusercontent.com/underscore42/ngpc-rtype-trilogy/main/screenshots/animated/anim.gif?v=2" alt="R-Type Neo gameplay" width="160">
 </p>
 
 ### [R-Type - Pocket Trilogy](https://github.com/underscore42/ngpc-rtype-trilogy) ⭐1
@@ -180,10 +181,10 @@ Side-scrolling shooter. The completed **Pocket Trilogy**. Includes all three cha
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-rtype-trilogy/main/screenshots/trilogy.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-rtype-trilogy/main/screenshots/animated/anim.gif" width="150"></td>
+<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-rtype-trilogy/main/screenshots/animated/anim.gif?v=3" width="150"></td>
 </tr>
 <tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-rtype-trilogy/main/screenshots/bw/bwanim.gif" width="150"></td>
+<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-rtype-trilogy/main/screenshots/bw/bwanim.gif?v=3" width="150"></td>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-r-type-ch2-bydo-incursion/main/screenshots/gameplay.png" width="150"></td></tr>
 </table>
 
@@ -224,6 +225,23 @@ Gem-matching puzzle battler — 11-fighter roster, story + endless modes. Work t
 
 ---
 
+## Sports
+
+### [Air Hockey](https://github.com/underscore42/airhockey)
+Original. Top-down air hockey, you against the CPU, first to 3. Roll the D-pad in circles to wind up a shot. Every match starts with the ice resurfacer doing its laps. Physics borrowed from La Catrina's pinball engine. Consider it a "hey, I'm back" release.
+<table>
+<tr>
+<td><img src="https://raw.githubusercontent.com/underscore42/airhockey/master/screenshots/airhockey-0002.png" width="150"></td>
+<td><img src="https://raw.githubusercontent.com/underscore42/airhockey/master/screenshots/airhockey-0003.png" width="150"></td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/underscore42/airhockey/master/screenshots/airhockey-0000.png" width="150"></td>
+<td><img src="https://raw.githubusercontent.com/underscore42/airhockey/master/screenshots/airhockey-0001.png" width="150"></td>
+</tr>
+</table>
+
+---
+
 ## What was I thinking
 
 ### [Zork I](https://github.com/underscore42/ngpc-zork-one) ⭐1
@@ -242,12 +260,14 @@ The text-adventure classic, parser and all, on a handheld. This was the second s
 ---
 
 ## Coming Soon
-</table>
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/underscore42/ngpc-r-type-ch1-star-rise/main/media/bwanim.gif" alt="R-Type Neo — Pocket Trilogy title screen" width="160">
+  <img src="https://raw.githubusercontent.com/underscore42/ngpc-rtype-trilogy/main/screenshots/bw/bwanim.gif?v=2" alt="R-Type Neo — Pocket Trilogy title screen" width="160">
 </p>
 
 > **Update, November 2026.** Sorry for the radio silence, and thanks for the check-ins. I’m all good. Had some troubles, but I’m back at it: everyone’s healthy again, we moved unexpectedly, and I had to rebuild a laptop.
+
+> **Update, December 2026.** New SSD on the laptop, build tree restored, Air Hockey as a "proof of life".
 
 **Cross fingers but I might make my own late ~~October~~ New Year’s target...**
 
@@ -265,10 +285,11 @@ The text-adventure classic, parser and all, on a handheld. This was the second s
 <td><img src="https://raw.githubusercontent.com/underscore42/underscore42/main/sidewinder-0008.png" width="80"></td>
 </tr>
 </table>
+
 ---
 
 <sub>The homages are non-commercial fan works — free ROMs, no carts sold,
-built as a what-could-have-been. La Catrina and Sidewinder are original IP.</sub>
+built as a what-could-have-been. La Catrina, Sidewinder and Air Hockey are original IP.</sub>
 
 <p align="center"><sub>🍔🍟🥤🧸 No tip jar — but if one gave you more fun than a Happy Meal would've, maybe send a bit where it might actually do some good:</sub></p>
 
