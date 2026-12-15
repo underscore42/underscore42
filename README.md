@@ -242,6 +242,15 @@ Original. Top-down air hockey, you against the CPU, first to 3. Roll the D-pad i
 
 ---
 
+## Racing
+### [WipeOut Pocket](https://github.com/underscore42/ngpc-wipeout)
+
+Anti-gravity racing, still leveraging those physic. A raster road at 60 fps, 3 ships, 3 tracks (Hakone Pass, Osaka Bay Night, Sakurajima Ash), speed pads, and CPU ships that bump you, mine your lane and drop back behind you to line up a rocket. Stack up to three items, barrel roll out of trouble. Will need to tune a bit on hardware, still have some CPU cycles to spare. Hmmm... how to make head-to-head next?
+
+<table> <tr> <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-wipeout/main/screenshots/wipeout-0000.png" width="150"></td> <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-wipeout/main/screenshots/wipeout-0007.png" width="150"></td> </tr> <tr> <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-wipeout/main/screenshots/wipeout-0016.png" width="150"></td> <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-wipeout/main/screenshots/wipeout-0018.png" width="150"></td> </tr> </table>
+
+---
+
 ## What was I thinking
 
 ### [Zork I](https://github.com/underscore42/ngpc-zork-one) ⭐1
