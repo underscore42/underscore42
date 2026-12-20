@@ -344,6 +344,7 @@ Four ways to go fast on a handheld with a 6 MHz CPU: a raster road, the same roa
 <td><img src="https://raw.githubusercontent.com/underscore42/kns-gpr/main/screenshots/showroom.png" width="150"></td>
 </tr>
 </table>
+<sub>GIF from the PC simulator, not real hardware. Your mileage will vary.</sub>
 
 ---
 
@@ -374,6 +375,7 @@ Four ways to go fast on a handheld with a 6 MHz CPU: a raster road, the same roa
 <td><img src="https://raw.githubusercontent.com/underscore42/ski-plane-flight-sim/main/screenshots/aoraki.png" width="150"></td>
 </tr>
 </table>
+<sub>GIF from the PC simulator, not real hardware. Your mileage will vary.</sub>
 
 ---
 
