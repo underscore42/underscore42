@@ -12,12 +12,16 @@
        *italics* or `backticks` inside a <td>. Use <em>/<code>/<br>.
        The real-hardware shots are a NESTED table inside the left cell,
        dropped to 180px so left+card stays under the README render width.
-     Per game: 4 shots at 150px in a 2x2 HTML TABLE.
+     Per game: a status line, a blurb, then 4 shots at 150px in a 2x2 HTML TABLE.
        Tables force 2-per-row on mobile (inline <p> images collapse to a
        single column on narrow phones); fixed 150px keeps pixel art crisp.
        GitHub adds faint cell borders + 2nd-row shading — can't be removed.
+     Status markers: ✅ released · 🧪 proof of concept · 🚧 work in progress.
+     Branches: qix and airhockey are on master; everything else is main.
+     Christmas 2026 repos (qix, ngpc-kns, ngpc-rally, kns-gpr,
+       ski-plane-flight-sim) must be PUBLIC before this goes up, or their
+       raw.githubusercontent images show as broken links.
      GIF banners stay as centered single images.
-     Ch3 screenshot filenames are GUESSES (Ch2 pattern) — verify.
      GIFs (anim.gif colour gameplay, bwanim.gif b/w Trilogy title) live in
      ngpc-rtype-trilogy/screenshots/{animated,bw}/. The ?v=2 on each URL
      busts GitHub's image-proxy cache; bump it if a GIF is replaced.
@@ -62,10 +66,41 @@ Built with the Toshiba TLCS-900H toolchain on the ameliandev NGPC framework, tes
 
 ---
 
-## Classic Arcade
+## 🎄 Christmas 2026 drop
 
-### [Asteroids Neo](https://github.com/underscore42/ngpc-asteroids-neo) ⭐4
-Rock-blaster rebuilt for NGPC — drift physics, waves, Old-School mode, Konami-code retro palette. First carts hand-flashed (5 so far); box / cart / sticker art in [`/media`](https://github.com/underscore42/ngpc-asteroids-neo/tree/main/media).
+Five new ROMs, free, in each repo's `release` folder:
+
+- **[QIX](#qix)** — claim 75% of the field. Arcade.
+- **[KNS Racing](#kns-racing)** — three racing games on one cart. Racing.
+- **[Southern Cross Rally](#southern-cross-rally)** — time-trial rally, three continents. Racing.
+- **[KNS : GPR](#kns--gpr--generic-polygon-racer)** — a polygon racer. Yes, polygons. Racing.
+- **[SKI PLANE](#ski-plane)** — a polygon flight sim. What was I thinking.
+
+Merry Christmas. 🎁
+
+---
+
+## The games
+
+✅ released · 🧪 proof of concept · 🚧 work in progress
+
+| Genre | Games |
+|---|---|
+| [Arcade](#arcade) | [Asteroids Neo](#asteroids-neo) · [Q*bert](#qbert) · [Frogger](#frogger-neo-or-arcade-or-coleco-vfd) · [BLUE PRINT](#blue-print) · [QIX](#qix) 🎄 |
+| [Blockers](#blockers) | [Tutankham](#tutankham) · [Pengu](#ペング--pengu) · [Pengu 2](#ペング2--pengu-2-オキナワのゆめ) |
+| [Shoot'em Ups](#shootem-ups) | [R-Type Pocket Trilogy](#r-type---pocket-trilogy) · [Last Resort Neo](#last-resort-neo) |
+| [Puzzle](#puzzle) | [Super Puzzle Fighter II Turbo](#super-puzzle-fighter-ii-turbo-snk-vs-capcom) |
+| [Sports](#sports) | [Air Hockey](#air-hockey) |
+| [Racing](#racing) | [WipeOut Pocket](#wipeout-pocket) · [KNS Racing](#kns-racing) 🎄 · [Southern Cross Rally](#southern-cross-rally) 🎄 · [KNS : GPR](#kns--gpr--generic-polygon-racer) 🎄 |
+| [What was I thinking](#what-was-i-thinking) | [Zork I](#zork-i) · [SKI PLANE](#ski-plane) 🎄 |
+| [Coming Soon](#coming-soon) | La Catrina · Sidewinder |
+
+---
+
+## Arcade
+
+### [Asteroids Neo](https://github.com/underscore42/ngpc-asteroids-neo)
+✅ ⭐4 · Rock-blaster rebuilt for NGPC — drift physics, waves, Old-School mode, Konami-code retro palette. First carts hand-flashed (5 so far); box / cart / sticker art in [`/media`](https://github.com/underscore42/ngpc-asteroids-neo/tree/main/media).
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-asteroids-neo/main/media/asteroids_neo_cover.png" width="150"></td>
@@ -77,8 +112,8 @@ Rock-blaster rebuilt for NGPC — drift physics, waves, Old-School mode, Konami-
 </tr>
 </table>
 
-### [Q*bert](https://github.com/underscore42/ngpc-qbert) ⭐1
-Q*Bert with Coily on your tail.
+### [Q*bert](https://github.com/underscore42/ngpc-qbert)
+✅ ⭐1 · Q*Bert with Coily on your tail.
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-qbert/main/screenshots/title.png" width="150"></td>
@@ -91,7 +126,7 @@ Q*Bert with Coily on your tail.
 </table>
 
 ### [Frogger Neo or Arcade or Coleco VFD](https://github.com/underscore42/ngpc-frogger-neo)
-Okay, it's FROGGER, just I couldn't make a decision. There are three ROMs in the release folder. Your choice, Classic Arcade, NGPC layout and Coleco VFD inspired Atomic play. Yes, it's the Multi-verse of Frogger.
+✅ · Okay, it's FROGGER, just I couldn't make a decision. There are three ROMs in the release folder. Your choice, Classic Arcade, NGPC layout and Coleco VFD inspired Atomic play. Yes, it's the Multi-verse of Frogger.
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-frogger-neo/main/screenshots/title.png" width="150"></td>
@@ -104,7 +139,7 @@ Okay, it's FROGGER, just I couldn't make a decision. There are three ROMs in the
 </table>
 
 ### [BLUE PRINT](https://github.com/underscore42/ngpc-blueprint)
-I grew up in a pool hall, which didn't have a lot of games to choose from, I use to play BLUE PRINT all the time.
+✅ · I grew up in a pool hall, which didn't have a lot of games to choose from, I use to play BLUE PRINT all the time.
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-blueprint/main/screenshots/blueprint-0000.png" width="150"></td>
@@ -116,10 +151,25 @@ I grew up in a pool hall, which didn't have a lot of games to choose from, I use
 </tr>
 </table>
 
+### [QIX](https://github.com/underscore42/qix)
+✅ 🎄 · Draw lines, close them off, claim 75% of the field before the Qix or the Sparx get you. Fast blue lines, or slow red ones for double points. Don't stop half way — the fuse is lit.
+<table>
+<tr>
+<td><img src="https://raw.githubusercontent.com/underscore42/qix/master/screenshots/title.png" width="150"></td>
+<td><img src="https://raw.githubusercontent.com/underscore42/qix/master/screenshots/drawing.png" width="150"></td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/underscore42/qix/master/screenshots/claimed.png" width="150"></td>
+<td><img src="https://raw.githubusercontent.com/underscore42/qix/master/screenshots/qix-roaming.png" width="150"></td>
+</tr>
+</table>
+
+---
+
 ## Blockers
 
-### [Tutankham](https://github.com/underscore42/ngpc-tutankham) ⭐2
-I couldn't get Brendan Fraser to cameo, sorry.
+### [Tutankham](https://github.com/underscore42/ngpc-tutankham)
+✅ ⭐2 · I couldn't get Brendan Fraser to cameo, sorry.
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-tutankham/main/screenshots/tutankham-0000.png" width="150"></td>
@@ -132,7 +182,7 @@ I couldn't get Brendan Fraser to cameo, sorry.
 </table>
 
 ### [ペング / Pengu](https://github.com/underscore42/pengu)
-氷のブロックを押して、スノービーを潰す。南極の名作へのオマージュ。
+✅ · 氷のブロックを押して、スノービーを潰す。南極の名作へのオマージュ。
 ゲーム内は全部カタカナ。四つのフィールド、倒し方は三通り —
 ブロックで潰す、タマゴのうちに砕く、壁に押しつけて凍らせて踏む。
 
@@ -149,11 +199,11 @@ Menus and HUD entirely in katakana — it seemed right.</sub>
 </tr>
 </table>
 
-### [ペング2 / Pengu 2: オキナワのゆめ](https://github.com/underscore42/pengu2)
-砂のブロックを押して、赤いカニを潰す。ヤシの葉かげにカニが隠れる。
+### [ペング2 / Pengu 2: オキナワのゆめ](https://github.com/underscore42/pengu2-okinawa-yume)
+🚧 Beta · 砂のブロックを押して、赤いカニを潰す。ヤシの葉かげにカニが隠れる。
 カニは海からやってくる。パイナップルを取ると葉が舞い上がる。
 
-<sub><b>Beta.</b> Not a reskin — palm trunks you can't move, and fronds on the
+<sub>Not a reskin — palm trunks you can't move, and fronds on the
 second scroll plane drawn <em>over</em> the sprites, so crabs hide under the
 canopy. Every palm has its own canopy shape. Crabs come in from the sea, and
 a pineapple blows the leaves clear for a moment. Same penguin, wrong hemisphere.</sub>
@@ -176,8 +226,8 @@ a pineapple blows the leaves clear for a moment. Same penguin, wrong hemisphere.
   <img src="https://raw.githubusercontent.com/underscore42/ngpc-rtype-trilogy/main/screenshots/animated/anim.gif?v=2" alt="R-Type Neo gameplay" width="160">
 </p>
 
-### [R-Type - Pocket Trilogy](https://github.com/underscore42/ngpc-rtype-trilogy) ⭐1
-Side-scrolling shooter. The completed **Pocket Trilogy**. Includes all three chapters and the Epilogue, 35 zones total. 
+### [R-Type - Pocket Trilogy](https://github.com/underscore42/ngpc-rtype-trilogy)
+✅ ⭐1 · Side-scrolling shooter. The completed **Pocket Trilogy**. Includes all three chapters and the Epilogue, 35 zones total.
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-rtype-trilogy/main/screenshots/trilogy.png" width="150"></td>
@@ -193,8 +243,8 @@ Side-scrolling shooter. The completed **Pocket Trilogy**. Includes all three cha
 >     [R-Type Neo — Chapter 2: Bydo Incursion](https://github.com/underscore42/ngpc-r-type-ch2-bydo-incursion) <br>
 >     [R-Type Neo — Chapter 3: Star Fall](https://github.com/underscore42/ngpc-r-type-ch3-star-fall) <br>
 
-### [Last Resort Neo](https://github.com/underscore42/ngpc-last-resort) ⭐1
-Side-scrolling shooter: engage ground and air units. Multiple weapon types, pulse and rapid fire, orbiting battle pod just like the arcade.
+### [Last Resort Neo](https://github.com/underscore42/ngpc-last-resort)
+✅ ⭐1 · Side-scrolling shooter: engage ground and air units. Multiple weapon types, pulse and rapid fire, orbiting battle pod just like the arcade.
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-last-resort/main/screenshots/lastresort-0021.png" width="150"></td>
@@ -210,8 +260,8 @@ Side-scrolling shooter: engage ground and air units. Multiple weapon types, puls
 
 ## Puzzle
 
-### [Super Puzzle Fighter II Turbo: SNK vs CAPCOM](https://github.com/underscore42/ngpc-super-puzzle-fighter-turbo-II-snk-vs-capcom) ⭐4
-Gem-matching puzzle battler — 11-fighter roster, story + endless modes. Work to figure out the devkit.
+### [Super Puzzle Fighter II Turbo: SNK vs CAPCOM](https://github.com/underscore42/ngpc-super-puzzle-fighter-turbo-II-snk-vs-capcom)
+✅ ⭐4 · Gem-matching puzzle battler — 11-fighter roster, story + endless modes. Work to figure out the devkit. v1.2 brings the sound back.
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-super-puzzle-fighter-turbo-II-snk-vs-capcom/main/snaps/cotton_n_silk-0001.png" width="150"></td>
@@ -228,7 +278,7 @@ Gem-matching puzzle battler — 11-fighter roster, story + endless modes. Work t
 ## Sports
 
 ### [Air Hockey](https://github.com/underscore42/airhockey)
-Original. Top-down air hockey, you against the CPU, first to 3. Roll the D-pad in circles to wind up a shot. Every match starts with the ice resurfacer doing its laps. Physics borrowed from La Catrina's pinball engine. Consider it a "hey, I'm back" release.
+✅ · Original. Top-down air hockey, you against the CPU, first to 3. Roll the D-pad in circles to wind up a shot. Every match starts with the ice resurfacer doing its laps. Physics borrowed from La Catrina's pinball engine. Consider it a "hey, I'm back" release.
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/airhockey/master/screenshots/airhockey-0002.png" width="150"></td>
@@ -243,18 +293,67 @@ Original. Top-down air hockey, you against the CPU, first to 3. Roll the D-pad i
 ---
 
 ## Racing
+
+Four ways to go fast on a handheld with a 6 MHz CPU: a raster road, the same road three ways, a rally stage, and the one that draws every pixel itself.
+
 ### [WipeOut Pocket](https://github.com/underscore42/ngpc-wipeout)
+✅ · Anti-gravity racing, still leveraging those physics. A raster road at 60 fps, 3 ships, 3 tracks (Lake Hakone, Osaka Bay Night, Sakurajima Ash), speed pads, and CPU ships that bump you, mine your lane and drop back behind you to line up a rocket. Stack up to three items, barrel roll out of trouble. Now with sound. Hmmm... how to make head-to-head next?
+<table>
+<tr>
+<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-wipeout/main/screenshots/wipeout-0000.png" width="150"></td>
+<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-wipeout/main/screenshots/wipeout-0007.png" width="150"></td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-wipeout/main/screenshots/wipeout-0016.png" width="150"></td>
+<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-wipeout/main/screenshots/wipeout-0018.png" width="150"></td>
+</tr>
+</table>
 
-Anti-gravity racing, still leveraging those physic. A raster road at 60 fps, 3 ships, 3 tracks (Hakone Pass, Osaka Bay Night, Sakurajima Ash), speed pads, and CPU ships that bump you, mine your lane and drop back behind you to line up a rocket. Stack up to three items, barrel roll out of trouble. Will need to tune a bit on hardware, still have some CPU cycles to spare. Hmmm... how to make head-to-head next?
+### [KNS Racing](https://github.com/underscore42/ngpc-kns)
+✅ 🎄 · *Kansai Not So.* Three racing games on one cart, in the long tradition of PSX racers that all ran on the same engine. Superbikes on island road courses, open wheelers on street circuits, stock cars on the ovals. Time trials with a ghost. Try the Konami code on the title. Then try Down five times.
+<table>
+<tr>
+<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-kns/main/screenshots/kns-title.png" width="150"></td>
+<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-kns/main/screenshots/kns-superbike.png" width="150"></td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-kns/main/screenshots/kns-street.png" width="150"></td>
+<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-kns/main/screenshots/kns-motorway.png" width="150"></td>
+</tr>
+</table>
 
-<table> <tr> <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-wipeout/main/screenshots/wipeout-0000.png" width="150"></td> <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-wipeout/main/screenshots/wipeout-0007.png" width="150"></td> </tr> <tr> <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-wipeout/main/screenshots/wipeout-0016.png" width="150"></td> <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-wipeout/main/screenshots/wipeout-0018.png" width="150"></td> </tr> </table>
+### [Southern Cross Rally](https://github.com/underscore42/ngpc-rally)
+✅ 🎄 · Time-trial rally. One car, one stage, the clock. Outback sand, Milford gravel, Antarctic snow. Three cars: the KIWI, the DINGO and the WOMBAT. Race your own ghost.
+<table>
+<tr>
+<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-rally/main/screenshots/sim-outback-hairpin.gif" width="150"></td>
+<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-rally/main/screenshots/sim-milford.png" width="150"></td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-rally/main/screenshots/sim-antarctica-crest.png" width="150"></td>
+<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-rally/main/screenshots/sim-car-select.png" width="150"></td>
+</tr>
+</table>
+
+### [KNS : GPR — Generic Polygon Racer](https://github.com/underscore42/kns-gpr)
+🧪 🎄 · Ridge Racer on a Neo Geo Pocket. Every car, wall and building is a polygon. Eight cars, three laps, a grid girl, a light tree, a TV helicopter and a five-speed box with real dials. It runs at somewhere between 2 and 7 frames a second, which is why it's called a proof of concept. Named so the title doesn't promise a drift you can't pull off.
+<table>
+<tr>
+<td><img src="https://raw.githubusercontent.com/underscore42/kns-gpr/main/screenshots/title.png" width="150"></td>
+<td><img src="https://raw.githubusercontent.com/underscore42/kns-gpr/main/screenshots/grid.png" width="150"></td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/underscore42/kns-gpr/main/screenshots/race.png" width="150"></td>
+<td><img src="https://raw.githubusercontent.com/underscore42/kns-gpr/main/screenshots/showroom.png" width="150"></td>
+</tr>
+</table>
 
 ---
 
 ## What was I thinking
 
-### [Zork I](https://github.com/underscore42/ngpc-zork-one) ⭐1
-The text-adventure classic, parser and all, on a handheld. This was the second stupidest idea I came up with.
+### [Zork I](https://github.com/underscore42/ngpc-zork-one)
+✅ ⭐1 · The text-adventure classic, parser and all, on a handheld. This was the second stupidest idea I came up with.
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-zork-one/main/screenshots/title.png" width="150"></td>
@@ -263,6 +362,19 @@ The text-adventure classic, parser and all, on a handheld. This was the second s
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-zork-one/main/screenshots/zork-0007.png" width="150"></td>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-zork-one/main/media/cartidge_mockup.png" width="150"></td>
+</tr>
+</table>
+
+### [SKI PLANE](https://github.com/underscore42/ski-plane-flight-sim)
+🚧 100% work in progress 🎄 · The stupidest idea. A polygon flight sim. Take a ski plane off from the valley strip under Aoraki/Mount Cook, land uphill on the Tasman Glacier, take off downhill, round the summit. Fuel only at the main strip. Original IP, and I've been on that plane. Laggy, slow, and very ambitious.
+<table>
+<tr>
+<td><img src="https://raw.githubusercontent.com/underscore42/ski-plane-flight-sim/main/screenshots/aerodrome.png" width="150"></td>
+<td><img src="https://raw.githubusercontent.com/underscore42/ski-plane-flight-sim/main/screenshots/climb-out.png" width="150"></td>
+</tr>
+<tr>
+<td><img src="https://raw.githubusercontent.com/underscore42/ski-plane-flight-sim/main/screenshots/glacier-approach.png" width="150"></td>
+<td><img src="https://raw.githubusercontent.com/underscore42/ski-plane-flight-sim/main/screenshots/aoraki.png" width="150"></td>
 </tr>
 </table>
 
@@ -276,7 +388,7 @@ The text-adventure classic, parser and all, on a handheld. This was the second s
 
 > **Update, November 2026.** Sorry for the radio silence, and thanks for the check-ins. I’m all good. Had some troubles, but I’m back at it: everyone’s healthy again, we moved unexpectedly, and I had to rebuild a laptop.
 
-> **Update, December 2026.** New SSD on the laptop, build tree restored, Air Hockey as a "proof of life".
+> **Update, December 2026.** New SSD on the laptop, build tree restored, Air Hockey as a "proof of life". Then a Christmas drop: QIX, three racers and a flight sim.
 
 **Cross fingers but I might make my own late ~~October~~ New Year’s target...**
 
@@ -298,7 +410,8 @@ The text-adventure classic, parser and all, on a handheld. This was the second s
 ---
 
 <sub>The homages are non-commercial fan works — free ROMs, no carts sold,
-built as a what-could-have-been. La Catrina, Sidewinder and Air Hockey are original IP.</sub>
+built as a what-could-have-been. La Catrina, Sidewinder, Air Hockey, KNS Racing,
+Southern Cross Rally, KNS : GPR and SKI PLANE are original IP.</sub>
 
 <p align="center"><sub>🍔🍟🥤🧸 No tip jar — but if one gave you more fun than a Happy Meal would've, maybe send a bit where it might actually do some good:</sub></p>
 
