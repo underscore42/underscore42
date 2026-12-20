@@ -91,8 +91,8 @@ Merry Christmas. 🎁
 | [Shoot'em Ups](#shootem-ups) | [R-Type Pocket Trilogy](#r-type---pocket-trilogy) · [Last Resort Neo](#last-resort-neo) |
 | [Puzzle](#puzzle) | [Super Puzzle Fighter II Turbo](#super-puzzle-fighter-ii-turbo-snk-vs-capcom) |
 | [Sports](#sports) | [Air Hockey](#air-hockey) |
-| [Racing](#racing) | [WipeOut Pocket](#wipeout-pocket) · [KNS Racing](#kns-racing) 🎄 · [Southern Cross Rally](#southern-cross-rally) 🎄 · [KNS : GPR](#kns--gpr--generic-polygon-racer) 🎄 |
-| [What was I thinking](#what-was-i-thinking) | [Zork I](#zork-i) · [SKI PLANE](#ski-plane) 🎄 |
+| [Racing](#racing) | [WipeOut Pocket](#wipeout-pocket) · [KNS Racing](#kns-racing) 🎄 · [Southern Cross Rally](#southern-cross-rally) 🎄 · [KNS : GPR](#kns--gpr--generic-polygon-racer) 🎄🧪 |
+| [What was I thinking](#what-was-i-thinking) | [Zork I](#zork-i) · [SKI PLANE](#ski-plane) 🎄🧪 |
 | [Coming Soon](#coming-soon) | La Catrina · Sidewinder |
 
 ---
@@ -152,7 +152,7 @@ Merry Christmas. 🎁
 </table>
 
 ### [QIX](https://github.com/underscore42/qix)
-✅ 🎄 · Draw lines, close them off, claim 75% of the field before the Qix or the Sparx get you. Fast blue lines, or slow red ones for double points. Don't stop half way — the fuse is lit.
+✅ 🎄 · Qix and the Sparx.
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/qix/master/screenshots/title.png" width="150"></td>
@@ -222,9 +222,6 @@ a pineapple blows the leaves clear for a moment. Same penguin, wrong hemisphere.
 
 ## Shoot'em Ups
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/underscore42/ngpc-rtype-trilogy/main/screenshots/animated/anim.gif?v=2" alt="R-Type Neo gameplay" width="160">
-</p>
 
 ### [R-Type - Pocket Trilogy](https://github.com/underscore42/ngpc-rtype-trilogy)
 ✅ ⭐1 · Side-scrolling shooter. The completed **Pocket Trilogy**. Includes all three chapters and the Epilogue, 35 zones total.
@@ -294,7 +291,7 @@ a pineapple blows the leaves clear for a moment. Same penguin, wrong hemisphere.
 
 ## Racing
 
-Four ways to go fast on a handheld with a 6 MHz CPU: a raster road, the same road three ways, a rally stage, and the one that draws every pixel itself.
+Four ways to go fast on a handheld with a 6 MHz CPU: a raster road, the same road three ways, a rally stage, and the one that draws every pixel itself. Yeah, I've been working on a race game since April!
 
 ### [WipeOut Pocket](https://github.com/underscore42/ngpc-wipeout)
 ✅ · Anti-gravity racing, still leveraging those physics. A raster road at 60 fps, 3 ships, 3 tracks (Lake Hakone, Osaka Bay Night, Sakurajima Ash), speed pads, and CPU ships that bump you, mine your lane and drop back behind you to line up a rocket. Stack up to three items, barrel roll out of trouble. Now with sound. Hmmm... how to make head-to-head next?
@@ -314,11 +311,11 @@ Four ways to go fast on a handheld with a 6 MHz CPU: a raster road, the same roa
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-kns/main/screenshots/kns-title.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-kns/main/screenshots/kns-superbike.png" width="150"></td>
+<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-kns/main/screenshots/kns-motorway.png" width="150"></td>
 </tr>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-kns/main/screenshots/kns-street.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-kns/main/screenshots/kns-motorway.png" width="150"></td>
+<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-kns/main/screenshots/kns-superbike.png" width="150"></td>
 </tr>
 </table>
 
@@ -336,7 +333,7 @@ Four ways to go fast on a handheld with a 6 MHz CPU: a raster road, the same roa
 </table>
 
 ### [KNS : GPR — Generic Polygon Racer](https://github.com/underscore42/kns-gpr)
-🧪 🎄 · Ridge Racer on a Neo Geo Pocket. Every car, wall and building is a polygon. Eight cars, three laps, a grid girl, a light tree, a TV helicopter and a five-speed box with real dials. It runs at somewhere between 2 and 7 frames a second, which is why it's called a proof of concept. Named so the title doesn't promise a drift you can't pull off.
+🧪 🎄 · Definitely not Ridge Racer on a Neo Geo Pocket. Every car, wall and building is a polygon. Eight cars, three laps, a grid "girl", a light tree, a TV helicopter and a five-speed box with real dials. It runs at somewhere between 2 and 7 frames a second, definitely a proof of concept.
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/kns-gpr/main/screenshots/title.png" width="150"></td>
@@ -381,10 +378,6 @@ Four ways to go fast on a handheld with a 6 MHz CPU: a raster road, the same roa
 ---
 
 ## Coming Soon
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/underscore42/ngpc-rtype-trilogy/main/screenshots/bw/bwanim.gif?v=2" alt="R-Type Neo — Pocket Trilogy title screen" width="160">
-</p>
 
 > **Update, November 2026.** Sorry for the radio silence, and thanks for the check-ins. I’m all good. Had some troubles, but I’m back at it: everyone’s healthy again, we moved unexpectedly, and I had to rebuild a laptop.
 
