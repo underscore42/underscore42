@@ -100,7 +100,7 @@ Merry Christmas. 🎁
 ## Arcade
 
 ### [Asteroids Neo](https://github.com/underscore42/ngpc-asteroids-neo)
-✅ ⭐4 · Rock-blaster rebuilt for NGPC — drift physics, waves, Old-School mode, Konami-code retro palette. First carts hand-flashed (5 so far); box / cart / sticker art in [`/media`](https://github.com/underscore42/ngpc-asteroids-neo/tree/main/media).
+✅ <img src="https://img.shields.io/github/stars/underscore42/ngpc-asteroids-neo?style=social" alt="stars" align="absmiddle"> · Rock-blaster rebuilt for NGPC — drift physics, waves, Old-School mode, Konami-code retro palette. First carts hand-flashed (5 so far); box / cart / sticker art in [`/media`](https://github.com/underscore42/ngpc-asteroids-neo/tree/main/media).
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-asteroids-neo/main/media/asteroids_neo_cover.png" width="150"></td>
@@ -113,7 +113,7 @@ Merry Christmas. 🎁
 </table>
 
 ### [Q*bert](https://github.com/underscore42/ngpc-qbert)
-✅ ⭐1 · Q*Bert with Coily on your tail.
+✅ <img src="https://img.shields.io/github/stars/underscore42/ngpc-qbert?style=social" alt="stars" align="absmiddle"> · Q*Bert with Coily on your tail.
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-qbert/main/screenshots/title.png" width="150"></td>
@@ -126,7 +126,7 @@ Merry Christmas. 🎁
 </table>
 
 ### [Frogger Neo or Arcade or Coleco VFD](https://github.com/underscore42/ngpc-frogger-neo)
-✅ · Okay, it's FROGGER, just I couldn't make a decision. There are three ROMs in the release folder. Your choice, Classic Arcade, NGPC layout and Coleco VFD inspired Atomic play. Yes, it's the Multi-verse of Frogger.
+✅ <img src="https://img.shields.io/github/stars/underscore42/ngpc-frogger-neo?style=social" alt="stars" align="absmiddle"> · Okay, it's FROGGER, just I couldn't make a decision. There are three ROMs in the release folder. Your choice, Classic Arcade, NGPC layout and Coleco VFD inspired Atomic play. Yes, it's the Multi-verse of Frogger.
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-frogger-neo/main/screenshots/title.png" width="150"></td>
@@ -139,7 +139,7 @@ Merry Christmas. 🎁
 </table>
 
 ### [BLUE PRINT](https://github.com/underscore42/ngpc-blueprint)
-✅ · I grew up in a pool hall, which didn't have a lot of games to choose from, I use to play BLUE PRINT all the time.
+✅ <img src="https://img.shields.io/github/stars/underscore42/ngpc-blueprint?style=social" alt="stars" align="absmiddle"> · I grew up in a pool hall, which didn't have a lot of games to choose from, I use to play BLUE PRINT all the time.
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-blueprint/main/screenshots/blueprint-0000.png" width="150"></td>
@@ -152,7 +152,7 @@ Merry Christmas. 🎁
 </table>
 
 ### [QIX](https://github.com/underscore42/qix)
-✅ 🎄 · Qix and the Sparx.
+✅ 🎄 <img src="https://img.shields.io/github/stars/underscore42/qix?style=social" alt="stars" align="absmiddle"> · Qix and the Sparx.
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/qix/master/screenshots/title.png" width="150"></td>
@@ -169,7 +169,7 @@ Merry Christmas. 🎁
 ## Blockers
 
 ### [Tutankham](https://github.com/underscore42/ngpc-tutankham)
-✅ ⭐2 · I couldn't get Brendan Fraser to cameo, sorry.
+✅ <img src="https://img.shields.io/github/stars/underscore42/ngpc-tutankham?style=social" alt="stars" align="absmiddle"> · I couldn't get Brendan Fraser to cameo, sorry.
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-tutankham/main/screenshots/tutankham-0000.png" width="150"></td>
@@ -182,7 +182,7 @@ Merry Christmas. 🎁
 </table>
 
 ### [ペング / Pengu](https://github.com/underscore42/pengu)
-✅ · 氷のブロックを押して、スノービーを潰す。南極の名作へのオマージュ。
+✅ <img src="https://img.shields.io/github/stars/underscore42/pengu?style=social" alt="stars" align="absmiddle"> · 氷のブロックを押して、スノービーを潰す。南極の名作へのオマージュ。
 ゲーム内は全部カタカナ。四つのフィールド、倒し方は三通り —
 ブロックで潰す、タマゴのうちに砕く、壁に押しつけて凍らせて踏む。
 
@@ -200,7 +200,7 @@ Menus and HUD entirely in katakana — it seemed right.</sub>
 </table>
 
 ### [ペング2 / Pengu 2: オキナワのゆめ](https://github.com/underscore42/pengu2-okinawa-yume)
-🚧 Beta · 砂のブロックを押して、赤いカニを潰す。ヤシの葉かげにカニが隠れる。
+🚧 Beta <img src="https://img.shields.io/github/stars/underscore42/pengu2-okinawa-yume?style=social" alt="stars" align="absmiddle"> · 砂のブロックを押して、赤いカニを潰す。ヤシの葉かげにカニが隠れる。
 カニは海からやってくる。パイナップルを取ると葉が舞い上がる。
 
 <sub>Not a reskin — palm trunks you can't move, and fronds on the
@@ -224,7 +224,7 @@ a pineapple blows the leaves clear for a moment. Same penguin, wrong hemisphere.
 
 
 ### [R-Type - Pocket Trilogy](https://github.com/underscore42/ngpc-rtype-trilogy)
-✅ ⭐1 · Side-scrolling shooter. The completed **Pocket Trilogy**. Includes all three chapters and the Epilogue, 35 zones total.
+✅ <img src="https://img.shields.io/github/stars/underscore42/ngpc-rtype-trilogy?style=social" alt="stars" align="absmiddle"> · Side-scrolling shooter. The completed **Pocket Trilogy**. Includes all three chapters and the Epilogue, 35 zones total.
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-rtype-trilogy/main/screenshots/trilogy.png" width="150"></td>
@@ -241,7 +241,7 @@ a pineapple blows the leaves clear for a moment. Same penguin, wrong hemisphere.
 >     [R-Type Neo — Chapter 3: Star Fall](https://github.com/underscore42/ngpc-r-type-ch3-star-fall) <br>
 
 ### [Last Resort Neo](https://github.com/underscore42/ngpc-last-resort)
-✅ ⭐1 · Side-scrolling shooter: engage ground and air units. Multiple weapon types, pulse and rapid fire, orbiting battle pod just like the arcade.
+✅ <img src="https://img.shields.io/github/stars/underscore42/ngpc-last-resort?style=social" alt="stars" align="absmiddle"> · Side-scrolling shooter: engage ground and air units. Multiple weapon types, pulse and rapid fire, orbiting battle pod just like the arcade.
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-last-resort/main/screenshots/lastresort-0021.png" width="150"></td>
@@ -258,7 +258,7 @@ a pineapple blows the leaves clear for a moment. Same penguin, wrong hemisphere.
 ## Puzzle
 
 ### [Super Puzzle Fighter II Turbo: SNK vs CAPCOM](https://github.com/underscore42/ngpc-super-puzzle-fighter-turbo-II-snk-vs-capcom)
-✅ ⭐4 · Gem-matching puzzle battler — 11-fighter roster, story + endless modes. Work to figure out the devkit. v1.2 brings the sound back.
+✅ <img src="https://img.shields.io/github/stars/underscore42/ngpc-super-puzzle-fighter-turbo-II-snk-vs-capcom?style=social" alt="stars" align="absmiddle"> · Gem-matching puzzle battler — 11-fighter roster, story + endless modes. Work to figure out the devkit. v1.2 brings the sound back.
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-super-puzzle-fighter-turbo-II-snk-vs-capcom/main/snaps/cotton_n_silk-0001.png" width="150"></td>
@@ -275,7 +275,7 @@ a pineapple blows the leaves clear for a moment. Same penguin, wrong hemisphere.
 ## Sports
 
 ### [Air Hockey](https://github.com/underscore42/airhockey)
-✅ · Original. Top-down air hockey, you against the CPU, first to 3. Roll the D-pad in circles to wind up a shot. Every match starts with the ice resurfacer doing its laps. Physics borrowed from La Catrina's pinball engine. Consider it a "hey, I'm back" release.
+✅ <img src="https://img.shields.io/github/stars/underscore42/airhockey?style=social" alt="stars" align="absmiddle"> · Original. Top-down air hockey, you against the CPU, first to 3. Roll the D-pad in circles to wind up a shot. Every match starts with the ice resurfacer doing its laps. Physics borrowed from La Catrina's pinball engine. Consider it a "hey, I'm back" release.
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/airhockey/master/screenshots/airhockey-0002.png" width="150"></td>
@@ -294,7 +294,7 @@ a pineapple blows the leaves clear for a moment. Same penguin, wrong hemisphere.
 Four ways to go fast on a handheld with a 6 MHz CPU: a raster road, the same road three ways, a rally stage, and the one that draws every pixel itself. Yeah, I've been working on a race game since April!
 
 ### [WipeOut Pocket](https://github.com/underscore42/ngpc-wipeout)
-✅ · Anti-gravity racing, still leveraging those physics. A raster road at 60 fps, 3 ships, 3 tracks (Lake Hakone, Osaka Bay Night, Sakurajima Ash), speed pads, and CPU ships that bump you, mine your lane and drop back behind you to line up a rocket. Stack up to three items, barrel roll out of trouble. Now with sound. Hmmm... how to make head-to-head next?
+✅ <img src="https://img.shields.io/github/stars/underscore42/ngpc-wipeout?style=social" alt="stars" align="absmiddle"> · Anti-gravity racing, still leveraging those physics. A raster road at 60 fps, 3 ships, 3 tracks (Lake Hakone, Osaka Bay Night, Sakurajima Ash), speed pads, and CPU ships that bump you, mine your lane and drop back behind you to line up a rocket. Stack up to three items, barrel roll out of trouble. Now with sound. Hmmm... how to make head-to-head next?
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-wipeout/main/screenshots/wipeout-0000.png" width="150"></td>
@@ -307,7 +307,7 @@ Four ways to go fast on a handheld with a 6 MHz CPU: a raster road, the same roa
 </table>
 
 ### [KNS Racing](https://github.com/underscore42/ngpc-kns)
-✅ 🎄 · *Kansai Not So.* Three racing games on one cart, in the long tradition of PSX racers that all ran on the same engine. Superbikes on island road courses, open wheelers on street circuits, stock cars on the ovals. Time trials with a ghost. Try the Konami code on the title. Then try Down five times.
+✅ 🎄 <img src="https://img.shields.io/github/stars/underscore42/ngpc-kns?style=social" alt="stars" align="absmiddle"> · *Kansai Not So.* Three racing games on one cart, in the long tradition of PSX racers that all ran on the same engine. Superbikes on island road courses, open wheelers on street circuits, stock cars on the ovals. Time trials with a ghost. Try the Konami code on the title. Then try Down five times.
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-kns/main/screenshots/kns-title.png" width="150"></td>
@@ -320,7 +320,7 @@ Four ways to go fast on a handheld with a 6 MHz CPU: a raster road, the same roa
 </table>
 
 ### [Southern Cross Rally](https://github.com/underscore42/ngpc-rally)
-✅ 🎄 · Time-trial rally. One car, one stage, the clock. Outback sand, Milford gravel, Antarctic snow. Three cars: the KIWI, the DINGO and the WOMBAT. Race your own ghost.
+✅ 🎄 <img src="https://img.shields.io/github/stars/underscore42/ngpc-rally?style=social" alt="stars" align="absmiddle"> · Time-trial rally. One car, one stage, the clock. Outback sand, Milford gravel, Antarctic snow. Three cars: the KIWI, the DINGO and the WOMBAT. Race your own ghost.
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-rally/main/screenshots/sim-outback-hairpin.gif" width="150"></td>
@@ -333,7 +333,7 @@ Four ways to go fast on a handheld with a 6 MHz CPU: a raster road, the same roa
 </table>
 
 ### [KNS : GPR — Generic Polygon Racer](https://github.com/underscore42/kns-gpr)
-🧪 🎄 · Definitely not Ridge Racer on a Neo Geo Pocket. Every car, wall and building is a polygon. Eight cars, three laps, a grid "girl", a light tree, a TV helicopter and a five-speed box with real dials. It runs at somewhere between 2 and 7 frames a second, definitely a proof of concept.
+🧪 🎄 <img src="https://img.shields.io/github/stars/underscore42/kns-gpr?style=social" alt="stars" align="absmiddle"> · Definitely not Ridge Racer on a Neo Geo Pocket. Every car, wall and building is a polygon. Eight cars, three laps, a grid "girl", a light tree, a TV helicopter and a five-speed box with real dials. It runs at somewhere between 2 and 7 frames a second, definitely a proof of concept.
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/kns-gpr/main/screenshots/kns-gpr.gif" width="150"></td>
@@ -350,7 +350,7 @@ Four ways to go fast on a handheld with a 6 MHz CPU: a raster road, the same roa
 ## What was I thinking
 
 ### [Zork I](https://github.com/underscore42/ngpc-zork-one)
-✅ ⭐1 · The text-adventure classic, parser and all, on a handheld. This was the second stupidest idea I came up with.
+✅ <img src="https://img.shields.io/github/stars/underscore42/ngpc-zork-one?style=social" alt="stars" align="absmiddle"> · The text-adventure classic, parser and all, on a handheld. This was the second stupidest idea I came up with.
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ngpc-zork-one/main/screenshots/title.png" width="150"></td>
@@ -363,7 +363,7 @@ Four ways to go fast on a handheld with a 6 MHz CPU: a raster road, the same roa
 </table>
 
 ### [SKI PLANE](https://github.com/underscore42/ski-plane-flight-sim)
-🚧 100% work in progress 🎄 · The stupidest idea. A polygon flight sim. Take a ski plane off from the valley strip under Aoraki/Mount Cook, land uphill on the Tasman Glacier, take off downhill, round the summit. Fuel only at the main strip. Original IP, and I've been on that plane. Laggy, slow, and very ambitious.
+🚧 100% work in progress 🎄 <img src="https://img.shields.io/github/stars/underscore42/ski-plane-flight-sim?style=social" alt="stars" align="absmiddle"> · The stupidest idea. A polygon flight sim. Take a ski plane off from the valley strip under Aoraki/Mount Cook, land uphill on the Tasman Glacier, take off downhill, round the summit. Fuel only at the main strip. Original IP, and I've been on that plane. Laggy, slow, and very ambitious.
 <table>
 <tr>
 <td><img src="https://raw.githubusercontent.com/underscore42/ski-plane-flight-sim/main/screenshots/ski-plane.gif" width="150"></td>
