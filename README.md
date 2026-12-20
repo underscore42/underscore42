@@ -336,7 +336,7 @@ Four ways to go fast on a handheld with a 6 MHz CPU: a raster road, the same roa
 🧪 🎄 · Definitely not Ridge Racer on a Neo Geo Pocket. Every car, wall and building is a polygon. Eight cars, three laps, a grid "girl", a light tree, a TV helicopter and a five-speed box with real dials. It runs at somewhere between 2 and 7 frames a second, definitely a proof of concept.
 <table>
 <tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/kns-gpr/main/screenshots/title.png" width="150"></td>
+<td><img src="https://raw.githubusercontent.com/underscore42/kns-gpr/main/screenshots/kns-gpr.gif" width="150"></td>
 <td><img src="https://raw.githubusercontent.com/underscore42/kns-gpr/main/screenshots/grid.png" width="150"></td>
 </tr>
 <tr>
@@ -366,7 +366,7 @@ Four ways to go fast on a handheld with a 6 MHz CPU: a raster road, the same roa
 🚧 100% work in progress 🎄 · The stupidest idea. A polygon flight sim. Take a ski plane off from the valley strip under Aoraki/Mount Cook, land uphill on the Tasman Glacier, take off downhill, round the summit. Fuel only at the main strip. Original IP, and I've been on that plane. Laggy, slow, and very ambitious.
 <table>
 <tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ski-plane-flight-sim/main/screenshots/aerodrome.png" width="150"></td>
+<td><img src="https://raw.githubusercontent.com/underscore42/ski-plane-flight-sim/main/screenshots/ski-plane.gif" width="150"></td>
 <td><img src="https://raw.githubusercontent.com/underscore42/ski-plane-flight-sim/main/screenshots/climb-out.png" width="150"></td>
 </tr>
 <tr>
