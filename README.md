@@ -68,17 +68,15 @@ Built with the Toshiba TLCS-900H toolchain on the ameliandev NGPC framework, tes
 
 ---
 
-## 🎄 Christmas 2026 drop
+## 🥊 Boxing Day 2026 release
 
-Five new ROMs, free, in each repo's `release` folder:
+**[Generic Polygon Boxing](https://github.com/underscore42/generic-polygon-boxing)** — a Boxing Day release, cue'd up early. Pre-rendered polygon boxers, side on, four opponents and a belt. Jab, hook, uppercut, block, duck. Pick your weight class and colours.
 
-- **[QIX](https://github.com/underscore42/qix)** — claim 75% of the field. Arcade.
-- **[KNS Racing](https://github.com/underscore42/ngpc-kns)** — three racing games on one cart. Racing.
-- **[Southern Cross Rally](https://github.com/underscore42/ngpc-rally)** — time-trial rally, three continents. Racing.
-- **[KNS : GPR](https://github.com/underscore42/kns-gpr)** — a polygon racer. Yes, polygons. Racing.
-- **[SKI PLANE](https://github.com/underscore42/ski-plane-flight-sim)** — a polygon flight sim. What was I thinking.
+Plus two shooters, both proofs of concept:
+- **[REDXEHT](https://github.com/underscore42/redxeht)** — a transforming robot and jet with an auto-aim laser. Ten caves and a boss. Read the name backwards.
+- **[DEEHPLIS](https://github.com/underscore42/deehplis)** — a pseudo-3D space shooter. Pick your weapons, twelve stages, Moonlight Sonata. Try the Konami code with red/cyan glasses.
 
-Merry Christmas. 🎁
+Free ROMs in each repo's `bin` folder.
 
 ---
 
@@ -88,13 +86,13 @@ Merry Christmas. 🎁
 
 | Genre | Games |
 |---|---|
-| [Arcade](#arcade) | [Asteroids Neo](https://github.com/underscore42/ngpc-asteroids-neo) · [Q*bert](https://github.com/underscore42/ngpc-qbert) · [Frogger](https://github.com/underscore42/ngpc-frogger-neo) · [BLUE PRINT](https://github.com/underscore42/ngpc-blueprint) · [QIX](https://github.com/underscore42/qix) 🎄 |
+| [Arcade](#arcade) | [Asteroids Neo](https://github.com/underscore42/ngpc-asteroids-neo) · [Q*bert](https://github.com/underscore42/ngpc-qbert) · [Frogger](https://github.com/underscore42/ngpc-frogger-neo) · [BLUE PRINT](https://github.com/underscore42/ngpc-blueprint) · [QIX](https://github.com/underscore42/qix) |
 | [Blockers](#blockers) | [Tutankham](https://github.com/underscore42/ngpc-tutankham) · [Pengu](https://github.com/underscore42/pengu) · [Pengu 2](https://github.com/underscore42/pengu2-okinawa-yume) |
-| [Shoot'em Ups](#shootem-ups) | [R-Type Pocket Trilogy](https://github.com/underscore42/ngpc-rtype-trilogy) · [Last Resort Neo](https://github.com/underscore42/ngpc-last-resort) |
+| [Shoot'em Ups](#shootem-ups) | [R-Type Pocket Trilogy](https://github.com/underscore42/ngpc-rtype-trilogy) · [Last Resort Neo](https://github.com/underscore42/ngpc-last-resort) · [REDXEHT](https://github.com/underscore42/redxeht) 🧪 · [DEEHPLIS](https://github.com/underscore42/deehplis) 🧪 |
 | [Puzzle](#puzzle) | [Super Puzzle Fighter II Turbo](https://github.com/underscore42/ngpc-super-puzzle-fighter-turbo-II-snk-vs-capcom) |
-| [Sports](#sports) | [Air Hockey](https://github.com/underscore42/airhockey) |
-| [Racing](#racing) | [WipeOut Pocket](https://github.com/underscore42/ngpc-wipeout) · [KNS Racing](https://github.com/underscore42/ngpc-kns) 🎄 · [Southern Cross Rally](https://github.com/underscore42/ngpc-rally) 🎄 · [KNS : GPR](https://github.com/underscore42/kns-gpr) 🎄🧪 |
-| [What was I thinking](#what-was-i-thinking) | [Zork I](#zork-i) · [SKI PLANE](https://github.com/underscore42/ski-plane-flight-sim) 🎄🧪 |
+| [Sports](#sports) | [Air Hockey](https://github.com/underscore42/airhockey) · [Generic Polygon Boxing](https://github.com/underscore42/generic-polygon-boxing) 🥊 |
+| [Racing](#racing) | [WipeOut Pocket](https://github.com/underscore42/ngpc-wipeout) · [KNS Racing](https://github.com/underscore42/ngpc-kns) · [Southern Cross Rally](https://github.com/underscore42/ngpc-rally) · [KNS : GPR](https://github.com/underscore42/kns-gpr)🧪 |
+| [What was I thinking](#what-was-i-thinking) | [Zork I](#zork-i) · [SKI PLANE](https://github.com/underscore42/ski-plane-flight-sim)🧪 |
 | [Coming Soon](#coming-soon) | La Catrina · Sidewinder |
 
 ---
@@ -109,7 +107,7 @@ Merry Christmas. 🎁
 <td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/ngpc-blueprint"><img src="https://raw.githubusercontent.com/underscore42/underscore42/main/cards/ngpc-blueprint.gif" width="160" alt="BLUE PRINT"></a><br><a href="https://github.com/underscore42/ngpc-blueprint"><b>BLUE PRINT</b></a><br><img src="https://img.shields.io/github/stars/underscore42/ngpc-blueprint?style=social" alt="stars"></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/qix"><img src="https://raw.githubusercontent.com/underscore42/underscore42/main/cards/qix.gif" width="160" alt="QIX"></a><br><a href="https://github.com/underscore42/qix"><b>QIX</b></a> 🎄<br><img src="https://img.shields.io/github/stars/underscore42/qix?style=social" alt="stars"></td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/qix"><img src="https://raw.githubusercontent.com/underscore42/underscore42/main/cards/qix.gif" width="160" alt="QIX"></a><br><a href="https://github.com/underscore42/qix"><b>QIX</b></a><br><img src="https://img.shields.io/github/stars/underscore42/qix?style=social" alt="stars"></td>
 <td width="25%"></td><td width="25%"></td><td width="25%"></td></tr>
 </table>
 
@@ -133,7 +131,7 @@ Merry Christmas. 🎁
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/ngpc-rtype-trilogy"><img src="https://raw.githubusercontent.com/underscore42/ngpc-rtype-trilogy/main/screenshots/animated/anim.gif?v=3" width="160" alt="R-Type Pocket Trilogy"></a><br><a href="https://github.com/underscore42/ngpc-rtype-trilogy"><b>R-Type Pocket Trilogy</b></a><br><img src="https://img.shields.io/github/stars/underscore42/ngpc-rtype-trilogy?style=social" alt="stars"></td>
 <td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/ngpc-last-resort"><img src="https://raw.githubusercontent.com/underscore42/underscore42/main/cards/ngpc-last-resort.gif" width="160" alt="Last Resort Neo"></a><br><a href="https://github.com/underscore42/ngpc-last-resort"><b>Last Resort Neo</b></a><br><img src="https://img.shields.io/github/stars/underscore42/ngpc-last-resort?style=social" alt="stars"></td>
-<td width="25%"></td><td width="25%"></td></tr>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/redxeht"><img src="https://raw.githubusercontent.com/underscore42/redxeht/main/screenshots/cave1.gif" width="160" alt="REDXEHT"></a><br><a href="https://github.com/underscore42/redxeht"><b>REDXEHT</b></a> 🧪<br><img src="https://img.shields.io/github/stars/underscore42/redxeht?style=social" alt="stars"></td><td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/deehplis"><img src="https://raw.githubusercontent.com/underscore42/deehplis/main/screenshots/play.gif" width="160" alt="DEEHPLIS"></a><br><a href="https://github.com/underscore42/deehplis"><b>DEEHPLIS</b></a> 🧪<br><img src="https://img.shields.io/github/stars/underscore42/deehplis?style=social" alt="stars"></td></tr>
 </table>
 
 ---
@@ -157,7 +155,7 @@ Merry Christmas. 🎁
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/airhockey"><img src="https://raw.githubusercontent.com/underscore42/underscore42/main/cards/airhockey.gif" width="160" alt="Air Hockey"></a><br><a href="https://github.com/underscore42/airhockey"><b>Air Hockey</b></a><br><img src="https://img.shields.io/github/stars/underscore42/airhockey?style=social" alt="stars"></td>
-<td width="25%"></td><td width="25%"></td><td width="25%"></td></tr>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/generic-polygon-boxing"><img src="https://raw.githubusercontent.com/underscore42/generic-polygon-boxing/main/screenshots/gpb.gif" width="160" alt="Generic Polygon Boxing"></a><br><a href="https://github.com/underscore42/generic-polygon-boxing"><b>Generic Polygon Boxing</b></a> 🥊<br><img src="https://img.shields.io/github/stars/underscore42/generic-polygon-boxing?style=social" alt="stars"></td><td width="25%"></td><td width="25%"></td></tr>
 </table>
 
 ---
@@ -167,9 +165,9 @@ Merry Christmas. 🎁
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/ngpc-wipeout"><img src="https://raw.githubusercontent.com/underscore42/underscore42/main/cards/ngpc-wipeout.gif" width="160" alt="WipeOut Pocket"></a><br><a href="https://github.com/underscore42/ngpc-wipeout"><b>WipeOut Pocket</b></a><br><img src="https://img.shields.io/github/stars/underscore42/ngpc-wipeout?style=social" alt="stars"></td>
-<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/ngpc-kns"><img src="https://raw.githubusercontent.com/underscore42/underscore42/main/cards/ngpc-kns.gif" width="160" alt="KNS Racing"></a><br><a href="https://github.com/underscore42/ngpc-kns"><b>KNS Racing</b></a> 🎄<br><img src="https://img.shields.io/github/stars/underscore42/ngpc-kns?style=social" alt="stars"></td>
-<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/ngpc-rally"><img src="https://raw.githubusercontent.com/underscore42/ngpc-rally/main/screenshots/sim-outback-hairpin.gif" width="160" alt="Southern Cross Rally"></a><br><a href="https://github.com/underscore42/ngpc-rally"><b>Southern Cross Rally</b></a> 🎄<br><img src="https://img.shields.io/github/stars/underscore42/ngpc-rally?style=social" alt="stars"></td>
-<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/kns-gpr"><img src="https://raw.githubusercontent.com/underscore42/kns-gpr/main/screenshots/kns-gpr.gif" width="160" alt="KNS : GPR"></a><br><a href="https://github.com/underscore42/kns-gpr"><b>KNS : GPR</b></a> 🧪 🎄<br><img src="https://img.shields.io/github/stars/underscore42/kns-gpr?style=social" alt="stars"></td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/ngpc-kns"><img src="https://raw.githubusercontent.com/underscore42/underscore42/main/cards/ngpc-kns.gif" width="160" alt="KNS Racing"></a><br><a href="https://github.com/underscore42/ngpc-kns"><b>KNS Racing</b></a><br><img src="https://img.shields.io/github/stars/underscore42/ngpc-kns?style=social" alt="stars"></td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/ngpc-rally"><img src="https://raw.githubusercontent.com/underscore42/ngpc-rally/main/screenshots/sim-outback-hairpin.gif" width="160" alt="Southern Cross Rally"></a><br><a href="https://github.com/underscore42/ngpc-rally"><b>Southern Cross Rally</b></a><br><img src="https://img.shields.io/github/stars/underscore42/ngpc-rally?style=social" alt="stars"></td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/kns-gpr"><img src="https://raw.githubusercontent.com/underscore42/kns-gpr/main/screenshots/kns-gpr.gif" width="160" alt="KNS : GPR"></a><br><a href="https://github.com/underscore42/kns-gpr"><b>KNS : GPR</b></a> 🧪<br><img src="https://img.shields.io/github/stars/underscore42/kns-gpr?style=social" alt="stars"></td>
 </tr>
 </table>
 
@@ -192,7 +190,7 @@ Merry Christmas. 🎁
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/ski-plane-flight-sim"><img src="https://raw.githubusercontent.com/underscore42/ski-plane-flight-sim/main/screenshots/ski-plane.gif" width="160" alt="SKI PLANE"></a><br><a href="https://github.com/underscore42/ski-plane-flight-sim"><b>SKI PLANE</b></a> 🚧 🎄<br><img src="https://img.shields.io/github/stars/underscore42/ski-plane-flight-sim?style=social" alt="stars"></td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/ski-plane-flight-sim"><img src="https://raw.githubusercontent.com/underscore42/ski-plane-flight-sim/main/screenshots/ski-plane.gif" width="160" alt="SKI PLANE"></a><br><a href="https://github.com/underscore42/ski-plane-flight-sim"><b>SKI PLANE</b></a> 🚧<br><img src="https://img.shields.io/github/stars/underscore42/ski-plane-flight-sim?style=social" alt="stars"></td>
 <td width="25%"></td><td width="25%"></td><td width="25%"></td></tr>
 </table>
 <sub>KNS : GPR and SKI PLANE GIFs are from the PC simulator, not real hardware.</sub>
@@ -225,7 +223,7 @@ Merry Christmas. 🎁
 ---
 
 <sub>The homages are non-commercial fan works — free ROMs, no carts sold,
-built as a what-could-have-been. La Catrina, Sidewinder, Air Hockey, KNS Racing,
+built as a what-could-have-been. La Catrina, Sidewinder, Air Hockey, Generic Polygon Boxing, KNS Racing,
 Southern Cross Rally, KNS : GPR and SKI PLANE are original IP.</sub>
 
 <p align="center"><sub>🍔🍟🥤🧸 No tip jar — but if one gave you more fun than a Happy Meal would've, maybe send a bit where it might actually do some good:</sub></p>
