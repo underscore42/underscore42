@@ -12,10 +12,12 @@
        *italics* or `backticks` inside a <td>. Use <em>/<code>/<br>.
        The real-hardware shots are a NESTED table inside the left cell,
        dropped to 180px so left+card stays under the README render width.
-     Per game: a status line, a blurb, then 4 shots at 150px in a 2x2 HTML TABLE.
-       Tables force 2-per-row on mobile (inline <p> images collapse to a
-       single column on narrow phones); fixed 150px keeps pixel art crisp.
-       GitHub adds faint cell borders + 2nd-row shading — can't be removed.
+     Per category: a 4-wide HTML table, one cell per game: a GIF (the game's
+       own, or cards/<repo>.gif in this repo, cycling its screenshots), the
+       name, the live star badge. Name and GIF both link to the repo.
+       No blurbs, except Zork, which keeps its own section.
+       To add a game: make cards/<repo>.gif (160x152, about 1.4 s a frame)
+       and add a <td> to its category's table, 4 to a row.
      Status markers: ✅ released · 🧪 proof of concept · 🚧 work in progress.
      Branches: qix and airhockey are on master; everything else is main.
      Christmas 2026 repos (qix, ngpc-kns, ngpc-rally, kns-gpr,
@@ -70,11 +72,11 @@ Built with the Toshiba TLCS-900H toolchain on the ameliandev NGPC framework, tes
 
 Five new ROMs, free, in each repo's `release` folder:
 
-- **[QIX](#qix)** — claim 75% of the field. Arcade.
-- **[KNS Racing](#kns-racing)** — three racing games on one cart. Racing.
-- **[Southern Cross Rally](#southern-cross-rally)** — time-trial rally, three continents. Racing.
-- **[KNS : GPR](#kns--gpr--generic-polygon-racer)** — a polygon racer. Yes, polygons. Racing.
-- **[SKI PLANE](#ski-plane)** — a polygon flight sim. What was I thinking.
+- **[QIX](https://github.com/underscore42/qix)** — claim 75% of the field. Arcade.
+- **[KNS Racing](https://github.com/underscore42/ngpc-kns)** — three racing games on one cart. Racing.
+- **[Southern Cross Rally](https://github.com/underscore42/ngpc-rally)** — time-trial rally, three continents. Racing.
+- **[KNS : GPR](https://github.com/underscore42/kns-gpr)** — a polygon racer. Yes, polygons. Racing.
+- **[SKI PLANE](https://github.com/underscore42/ski-plane-flight-sim)** — a polygon flight sim. What was I thinking.
 
 Merry Christmas. 🎁
 
@@ -86,265 +88,90 @@ Merry Christmas. 🎁
 
 | Genre | Games |
 |---|---|
-| [Arcade](#arcade) | [Asteroids Neo](#asteroids-neo) · [Q*bert](#qbert) · [Frogger](#frogger-neo-or-arcade-or-coleco-vfd) · [BLUE PRINT](#blue-print) · [QIX](#qix) 🎄 |
-| [Blockers](#blockers) | [Tutankham](#tutankham) · [Pengu](#ペング--pengu) · [Pengu 2](#ペング2--pengu-2-オキナワのゆめ) |
-| [Shoot'em Ups](#shootem-ups) | [R-Type Pocket Trilogy](#r-type---pocket-trilogy) · [Last Resort Neo](#last-resort-neo) |
-| [Puzzle](#puzzle) | [Super Puzzle Fighter II Turbo](#super-puzzle-fighter-ii-turbo-snk-vs-capcom) |
-| [Sports](#sports) | [Air Hockey](#air-hockey) |
-| [Racing](#racing) | [WipeOut Pocket](#wipeout-pocket) · [KNS Racing](#kns-racing) 🎄 · [Southern Cross Rally](#southern-cross-rally) 🎄 · [KNS : GPR](#kns--gpr--generic-polygon-racer) 🎄🧪 |
-| [What was I thinking](#what-was-i-thinking) | [Zork I](#zork-i) · [SKI PLANE](#ski-plane) 🎄🧪 |
+| [Arcade](#arcade) | [Asteroids Neo](https://github.com/underscore42/ngpc-asteroids-neo) · [Q*bert](https://github.com/underscore42/ngpc-qbert) · [Frogger](https://github.com/underscore42/ngpc-frogger-neo) · [BLUE PRINT](https://github.com/underscore42/ngpc-blueprint) · [QIX](https://github.com/underscore42/qix) 🎄 |
+| [Blockers](#blockers) | [Tutankham](https://github.com/underscore42/ngpc-tutankham) · [Pengu](https://github.com/underscore42/pengu) · [Pengu 2](https://github.com/underscore42/pengu2-okinawa-yume) |
+| [Shoot'em Ups](#shootem-ups) | [R-Type Pocket Trilogy](https://github.com/underscore42/ngpc-rtype-trilogy) · [Last Resort Neo](https://github.com/underscore42/ngpc-last-resort) |
+| [Puzzle](#puzzle) | [Super Puzzle Fighter II Turbo](https://github.com/underscore42/ngpc-super-puzzle-fighter-turbo-II-snk-vs-capcom) |
+| [Sports](#sports) | [Air Hockey](https://github.com/underscore42/airhockey) |
+| [Racing](#racing) | [WipeOut Pocket](https://github.com/underscore42/ngpc-wipeout) · [KNS Racing](https://github.com/underscore42/ngpc-kns) 🎄 · [Southern Cross Rally](https://github.com/underscore42/ngpc-rally) 🎄 · [KNS : GPR](https://github.com/underscore42/kns-gpr) 🎄🧪 |
+| [What was I thinking](#what-was-i-thinking) | [Zork I](#zork-i) · [SKI PLANE](https://github.com/underscore42/ski-plane-flight-sim) 🎄🧪 |
 | [Coming Soon](#coming-soon) | La Catrina · Sidewinder |
 
 ---
 
 ## Arcade
 
-### [Asteroids Neo](https://github.com/underscore42/ngpc-asteroids-neo)
-✅ <img src="https://img.shields.io/github/stars/underscore42/ngpc-asteroids-neo?style=social" alt="stars" align="absmiddle"> · Rock-blaster rebuilt for NGPC — drift physics, waves, Old-School mode, Konami-code retro palette. First carts hand-flashed (5 so far); box / cart / sticker art in [`/media`](https://github.com/underscore42/ngpc-asteroids-neo/tree/main/media).
 <table>
 <tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-asteroids-neo/main/media/asteroids_neo_cover.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-asteroids-neo/main/screenshots/asteroids-01.png" width="150"></td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/ngpc-asteroids-neo"><img src="https://raw.githubusercontent.com/underscore42/underscore42/main/cards/ngpc-asteroids-neo.gif" width="160" alt="Asteroids Neo"></a><br><a href="https://github.com/underscore42/ngpc-asteroids-neo"><b>Asteroids Neo</b></a><br><img src="https://img.shields.io/github/stars/underscore42/ngpc-asteroids-neo?style=social" alt="stars"></td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/ngpc-qbert"><img src="https://raw.githubusercontent.com/underscore42/underscore42/main/cards/ngpc-qbert.gif" width="160" alt="Q*bert"></a><br><a href="https://github.com/underscore42/ngpc-qbert"><b>Q*bert</b></a><br><img src="https://img.shields.io/github/stars/underscore42/ngpc-qbert?style=social" alt="stars"></td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/ngpc-frogger-neo"><img src="https://raw.githubusercontent.com/underscore42/underscore42/main/cards/ngpc-frogger-neo.gif" width="160" alt="Frogger"></a><br><a href="https://github.com/underscore42/ngpc-frogger-neo"><b>Frogger</b></a><br><img src="https://img.shields.io/github/stars/underscore42/ngpc-frogger-neo?style=social" alt="stars"></td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/ngpc-blueprint"><img src="https://raw.githubusercontent.com/underscore42/underscore42/main/cards/ngpc-blueprint.gif" width="160" alt="BLUE PRINT"></a><br><a href="https://github.com/underscore42/ngpc-blueprint"><b>BLUE PRINT</b></a><br><img src="https://img.shields.io/github/stars/underscore42/ngpc-blueprint?style=social" alt="stars"></td>
 </tr>
 <tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-asteroids-neo/main/screenshots/asteroids-02.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-asteroids-neo/main/screenshots/asteroids-03.png" width="150"></td>
-</tr>
-</table>
-
-### [Q*bert](https://github.com/underscore42/ngpc-qbert)
-✅ <img src="https://img.shields.io/github/stars/underscore42/ngpc-qbert?style=social" alt="stars" align="absmiddle"> · Q*Bert with Coily on your tail.
-<table>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-qbert/main/screenshots/title.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-qbert/main/screenshots/gameplay.png" width="150"></td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-qbert/main/screenshots/qbert-0004.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-qbert/main/screenshots/qbert-0005.png" width="150"></td>
-</tr>
-</table>
-
-### [Frogger Neo or Arcade or Coleco VFD](https://github.com/underscore42/ngpc-frogger-neo)
-✅ <img src="https://img.shields.io/github/stars/underscore42/ngpc-frogger-neo?style=social" alt="stars" align="absmiddle"> · Okay, it's FROGGER, just I couldn't make a decision. There are three ROMs in the release folder. Your choice, Classic Arcade, NGPC layout and Coleco VFD inspired Atomic play. Yes, it's the Multi-verse of Frogger.
-<table>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-frogger-neo/main/screenshots/title.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-frogger-neo/main/screenshots/frogger-neo.png" width="150"></td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-frogger-neo/main/screenshots/frogger-arcade.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-frogger-neo/main/screenshots/frogger-vfd.png" width="150"></td>
-</tr>
-</table>
-
-### [BLUE PRINT](https://github.com/underscore42/ngpc-blueprint)
-✅ <img src="https://img.shields.io/github/stars/underscore42/ngpc-blueprint?style=social" alt="stars" align="absmiddle"> · I grew up in a pool hall, which didn't have a lot of games to choose from, I use to play BLUE PRINT all the time.
-<table>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-blueprint/main/screenshots/blueprint-0000.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-blueprint/main/screenshots/blueprint-0001.png" width="150"></td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-blueprint/main/screenshots/blueprint-0002.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-blueprint/main/screenshots/blueprint-0003.png" width="150"></td>
-</tr>
-</table>
-
-### [QIX](https://github.com/underscore42/qix)
-✅ 🎄 <img src="https://img.shields.io/github/stars/underscore42/qix?style=social" alt="stars" align="absmiddle"> · Qix and the Sparx.
-<table>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/qix/master/screenshots/title.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/qix/master/screenshots/drawing.png" width="150"></td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/qix/master/screenshots/claimed.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/qix/master/screenshots/qix-roaming.png" width="150"></td>
-</tr>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/qix"><img src="https://raw.githubusercontent.com/underscore42/underscore42/main/cards/qix.gif" width="160" alt="QIX"></a><br><a href="https://github.com/underscore42/qix"><b>QIX</b></a> 🎄<br><img src="https://img.shields.io/github/stars/underscore42/qix?style=social" alt="stars"></td>
+<td width="25%"></td><td width="25%"></td><td width="25%"></td></tr>
 </table>
 
 ---
 
 ## Blockers
 
-### [Tutankham](https://github.com/underscore42/ngpc-tutankham)
-✅ <img src="https://img.shields.io/github/stars/underscore42/ngpc-tutankham?style=social" alt="stars" align="absmiddle"> · I couldn't get Brendan Fraser to cameo, sorry.
 <table>
 <tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-tutankham/main/screenshots/tutankham-0000.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-tutankham/main/screenshots/tutankham-0002.png" width="150"></td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-tutankham/main/screenshots/tutankham-0003.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-tutankham/main/screenshots/tutankham-0004.png" width="150"></td>
-</tr>
-</table>
-
-### [ペング / Pengu](https://github.com/underscore42/pengu)
-✅ <img src="https://img.shields.io/github/stars/underscore42/pengu?style=social" alt="stars" align="absmiddle"> · 氷のブロックを押して、スノービーを潰す。南極の名作へのオマージュ。
-ゲーム内は全部カタカナ。四つのフィールド、倒し方は三通り —
-ブロックで潰す、タマゴのうちに砕く、壁に押しつけて凍らせて踏む。
-
-<sub>Push ice blocks, squash the Sno-Bees. Four fields, three ways to kill.
-Menus and HUD entirely in katakana — it seemed right.</sub>
-<table>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/pengu/main/screenshots/pengu-0000.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/pengu/main/screenshots/pengu-0001.png" width="150"></td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/pengu/main/screenshots/pengu-0002.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/pengu/main/screenshots/pengu-0006.png" width="150"></td>
-</tr>
-</table>
-
-### [ペング2 / Pengu 2: オキナワのゆめ](https://github.com/underscore42/pengu2-okinawa-yume)
-🚧 Beta <img src="https://img.shields.io/github/stars/underscore42/pengu2-okinawa-yume?style=social" alt="stars" align="absmiddle"> · 砂のブロックを押して、赤いカニを潰す。ヤシの葉かげにカニが隠れる。
-カニは海からやってくる。パイナップルを取ると葉が舞い上がる。
-
-<sub>Not a reskin — palm trunks you can't move, and fronds on the
-second scroll plane drawn <em>over</em> the sprites, so crabs hide under the
-canopy. Every palm has its own canopy shape. Crabs come in from the sea, and
-a pineapple blows the leaves clear for a moment. Same penguin, wrong hemisphere.</sub>
-<table>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/pengu2-okinawa-yume/main/screenshots/pengu2-0000.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/pengu2-okinawa-yume/main/screenshots/pengu2-0001.png" width="150"></td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/pengu2-okinawa-yume/main/screenshots/pengu2-0004.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/pengu2-okinawa-yume/main/screenshots/pengu2-0005.png" width="150"></td>
-</tr>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/ngpc-tutankham"><img src="https://raw.githubusercontent.com/underscore42/underscore42/main/cards/ngpc-tutankham.gif" width="160" alt="Tutankham"></a><br><a href="https://github.com/underscore42/ngpc-tutankham"><b>Tutankham</b></a><br><img src="https://img.shields.io/github/stars/underscore42/ngpc-tutankham?style=social" alt="stars"></td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/pengu"><img src="https://raw.githubusercontent.com/underscore42/underscore42/main/cards/pengu.gif" width="160" alt="ペング / Pengu"></a><br><a href="https://github.com/underscore42/pengu"><b>ペング / Pengu</b></a><br><img src="https://img.shields.io/github/stars/underscore42/pengu?style=social" alt="stars"></td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/pengu2-okinawa-yume"><img src="https://raw.githubusercontent.com/underscore42/underscore42/main/cards/pengu2-okinawa-yume.gif" width="160" alt="ペング2 / Pengu 2"></a><br><a href="https://github.com/underscore42/pengu2-okinawa-yume"><b>ペング2 / Pengu 2</b></a> 🚧<br><img src="https://img.shields.io/github/stars/underscore42/pengu2-okinawa-yume?style=social" alt="stars"></td>
+<td width="25%"></td></tr>
 </table>
 
 ---
 
 ## Shoot'em Ups
 
-
-### [R-Type - Pocket Trilogy](https://github.com/underscore42/ngpc-rtype-trilogy)
-✅ <img src="https://img.shields.io/github/stars/underscore42/ngpc-rtype-trilogy?style=social" alt="stars" align="absmiddle"> · Side-scrolling shooter. The completed **Pocket Trilogy**. Includes all three chapters and the Epilogue, 35 zones total.
 <table>
 <tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-rtype-trilogy/main/screenshots/trilogy.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-rtype-trilogy/main/screenshots/animated/anim.gif?v=3" width="150"></td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-rtype-trilogy/main/screenshots/bw/bwanim.gif?v=3" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-r-type-ch2-bydo-incursion/main/screenshots/gameplay.png" width="150"></td></tr>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/ngpc-rtype-trilogy"><img src="https://raw.githubusercontent.com/underscore42/ngpc-rtype-trilogy/main/screenshots/animated/anim.gif?v=3" width="160" alt="R-Type Pocket Trilogy"></a><br><a href="https://github.com/underscore42/ngpc-rtype-trilogy"><b>R-Type Pocket Trilogy</b></a><br><img src="https://img.shields.io/github/stars/underscore42/ngpc-rtype-trilogy?style=social" alt="stars"></td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/ngpc-last-resort"><img src="https://raw.githubusercontent.com/underscore42/underscore42/main/cards/ngpc-last-resort.gif" width="160" alt="Last Resort Neo"></a><br><a href="https://github.com/underscore42/ngpc-last-resort"><b>Last Resort Neo</b></a><br><img src="https://img.shields.io/github/stars/underscore42/ngpc-last-resort?style=social" alt="stars"></td>
+<td width="25%"></td><td width="25%"></td></tr>
 </table>
 
-> Or if you prefer individual chapters <br>
->     [R-Type Neo — Chapter 1: Star Rise](https://github.com/underscore42/ngpc-r-type-ch1-star-rise) <br>
->     [R-Type Neo — Chapter 2: Bydo Incursion](https://github.com/underscore42/ngpc-r-type-ch2-bydo-incursion) <br>
->     [R-Type Neo — Chapter 3: Star Fall](https://github.com/underscore42/ngpc-r-type-ch3-star-fall) <br>
+---
 
-### [Last Resort Neo](https://github.com/underscore42/ngpc-last-resort)
-✅ <img src="https://img.shields.io/github/stars/underscore42/ngpc-last-resort?style=social" alt="stars" align="absmiddle"> · Side-scrolling shooter: engage ground and air units. Multiple weapon types, pulse and rapid fire, orbiting battle pod just like the arcade.
-<table>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-last-resort/main/screenshots/lastresort-0021.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-last-resort/main/screenshots/lastresort-0040.png" width="150"></td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-last-resort/main/screenshots/lastresort-0029.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-last-resort/main/screenshots/lastresort-0000.png" width="150"></td>
-</tr>
-</table>
+<sub>Single chapters: <a href="https://github.com/underscore42/ngpc-r-type-ch1-star-rise">1: Star Rise</a> · <a href="https://github.com/underscore42/ngpc-r-type-ch2-bydo-incursion">2: Bydo Incursion</a> · <a href="https://github.com/underscore42/ngpc-r-type-ch3-star-fall">3: Star Fall</a></sub>
 
 ---
 
 ## Puzzle
 
-### [Super Puzzle Fighter II Turbo: SNK vs CAPCOM](https://github.com/underscore42/ngpc-super-puzzle-fighter-turbo-II-snk-vs-capcom)
-✅ <img src="https://img.shields.io/github/stars/underscore42/ngpc-super-puzzle-fighter-turbo-II-snk-vs-capcom?style=social" alt="stars" align="absmiddle"> · Gem-matching puzzle battler — 11-fighter roster, story + endless modes. Work to figure out the devkit. v1.2 brings the sound back.
 <table>
 <tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-super-puzzle-fighter-turbo-II-snk-vs-capcom/main/snaps/cotton_n_silk-0001.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-super-puzzle-fighter-turbo-II-snk-vs-capcom/main/snaps/cotton_n_silk-0004.png" width="150"></td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-super-puzzle-fighter-turbo-II-snk-vs-capcom/main/snaps/cotton_n_silk-0003.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-super-puzzle-fighter-turbo-II-snk-vs-capcom/main/snaps/cotton_n_silk-0002.png" width="150"></td>
-</tr>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/ngpc-super-puzzle-fighter-turbo-II-snk-vs-capcom"><img src="https://raw.githubusercontent.com/underscore42/underscore42/main/cards/ngpc-super-puzzle-fighter-turbo-II-snk-vs-capcom.gif" width="160" alt="Super Puzzle Fighter II Turbo"></a><br><a href="https://github.com/underscore42/ngpc-super-puzzle-fighter-turbo-II-snk-vs-capcom"><b>Super Puzzle Fighter II Turbo</b></a><br><img src="https://img.shields.io/github/stars/underscore42/ngpc-super-puzzle-fighter-turbo-II-snk-vs-capcom?style=social" alt="stars"></td>
+<td width="25%"></td><td width="25%"></td><td width="25%"></td></tr>
 </table>
 
 ---
 
 ## Sports
 
-### [Air Hockey](https://github.com/underscore42/airhockey)
-✅ <img src="https://img.shields.io/github/stars/underscore42/airhockey?style=social" alt="stars" align="absmiddle"> · Original. Top-down air hockey, you against the CPU, first to 3. Roll the D-pad in circles to wind up a shot. Every match starts with the ice resurfacer doing its laps. Physics borrowed from La Catrina's pinball engine. Consider it a "hey, I'm back" release.
 <table>
 <tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/airhockey/master/screenshots/airhockey-0002.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/airhockey/master/screenshots/airhockey-0003.png" width="150"></td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/airhockey/master/screenshots/airhockey-0000.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/airhockey/master/screenshots/airhockey-0001.png" width="150"></td>
-</tr>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/airhockey"><img src="https://raw.githubusercontent.com/underscore42/underscore42/main/cards/airhockey.gif" width="160" alt="Air Hockey"></a><br><a href="https://github.com/underscore42/airhockey"><b>Air Hockey</b></a><br><img src="https://img.shields.io/github/stars/underscore42/airhockey?style=social" alt="stars"></td>
+<td width="25%"></td><td width="25%"></td><td width="25%"></td></tr>
 </table>
 
 ---
 
 ## Racing
 
-Four ways to go fast on a handheld with a 6 MHz CPU: a raster road, the same road three ways, a rally stage, and the one that draws every pixel itself. Yeah, I've been working on a race game since April!
-
-### [WipeOut Pocket](https://github.com/underscore42/ngpc-wipeout)
-✅ <img src="https://img.shields.io/github/stars/underscore42/ngpc-wipeout?style=social" alt="stars" align="absmiddle"> · Anti-gravity racing, still leveraging those physics. A raster road at 60 fps, 3 ships, 3 tracks (Lake Hakone, Osaka Bay Night, Sakurajima Ash), speed pads, and CPU ships that bump you, mine your lane and drop back behind you to line up a rocket. Stack up to three items, barrel roll out of trouble. Now with sound. Hmmm... how to make head-to-head next?
 <table>
 <tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-wipeout/main/screenshots/wipeout-0000.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-wipeout/main/screenshots/wipeout-0007.png" width="150"></td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-wipeout/main/screenshots/wipeout-0016.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-wipeout/main/screenshots/wipeout-0018.png" width="150"></td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/ngpc-wipeout"><img src="https://raw.githubusercontent.com/underscore42/underscore42/main/cards/ngpc-wipeout.gif" width="160" alt="WipeOut Pocket"></a><br><a href="https://github.com/underscore42/ngpc-wipeout"><b>WipeOut Pocket</b></a><br><img src="https://img.shields.io/github/stars/underscore42/ngpc-wipeout?style=social" alt="stars"></td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/ngpc-kns"><img src="https://raw.githubusercontent.com/underscore42/underscore42/main/cards/ngpc-kns.gif" width="160" alt="KNS Racing"></a><br><a href="https://github.com/underscore42/ngpc-kns"><b>KNS Racing</b></a> 🎄<br><img src="https://img.shields.io/github/stars/underscore42/ngpc-kns?style=social" alt="stars"></td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/ngpc-rally"><img src="https://raw.githubusercontent.com/underscore42/ngpc-rally/main/screenshots/sim-outback-hairpin.gif" width="160" alt="Southern Cross Rally"></a><br><a href="https://github.com/underscore42/ngpc-rally"><b>Southern Cross Rally</b></a> 🎄<br><img src="https://img.shields.io/github/stars/underscore42/ngpc-rally?style=social" alt="stars"></td>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/kns-gpr"><img src="https://raw.githubusercontent.com/underscore42/kns-gpr/main/screenshots/kns-gpr.gif" width="160" alt="KNS : GPR"></a><br><a href="https://github.com/underscore42/kns-gpr"><b>KNS : GPR</b></a> 🧪 🎄<br><img src="https://img.shields.io/github/stars/underscore42/kns-gpr?style=social" alt="stars"></td>
 </tr>
 </table>
-
-### [KNS Racing](https://github.com/underscore42/ngpc-kns)
-✅ 🎄 <img src="https://img.shields.io/github/stars/underscore42/ngpc-kns?style=social" alt="stars" align="absmiddle"> · *Kansai Not So.* Three racing games on one cart, in the long tradition of PSX racers that all ran on the same engine. Superbikes on island road courses, open wheelers on street circuits, stock cars on the ovals. Time trials with a ghost. Try the Konami code on the title. Then try Down five times.
-<table>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-kns/main/screenshots/kns-title.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-kns/main/screenshots/kns-motorway.png" width="150"></td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-kns/main/screenshots/kns-street.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-kns/main/screenshots/kns-superbike.png" width="150"></td>
-</tr>
-</table>
-
-### [Southern Cross Rally](https://github.com/underscore42/ngpc-rally)
-✅ 🎄 <img src="https://img.shields.io/github/stars/underscore42/ngpc-rally?style=social" alt="stars" align="absmiddle"> · Time-trial rally. One car, one stage, the clock. Outback sand, Milford gravel, Antarctic snow. Three cars: the KIWI, the DINGO and the WOMBAT. Race your own ghost.
-<table>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-rally/main/screenshots/sim-outback-hairpin.gif" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-rally/main/screenshots/sim-milford.png" width="150"></td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-rally/main/screenshots/sim-antarctica-crest.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ngpc-rally/main/screenshots/sim-car-select.png" width="150"></td>
-</tr>
-</table>
-
-### [KNS : GPR — Generic Polygon Racer](https://github.com/underscore42/kns-gpr)
-🧪 🎄 <img src="https://img.shields.io/github/stars/underscore42/kns-gpr?style=social" alt="stars" align="absmiddle"> · Definitely not Ridge Racer on a Neo Geo Pocket. Every car, wall and building is a polygon. Eight cars, three laps, a grid "girl", a light tree, a TV helicopter and a five-speed box with real dials. It runs at somewhere between 2 and 7 frames a second, definitely a proof of concept.
-<table>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/kns-gpr/main/screenshots/kns-gpr.gif" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/kns-gpr/main/screenshots/grid.png" width="150"></td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/kns-gpr/main/screenshots/race.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/kns-gpr/main/screenshots/showroom.png" width="150"></td>
-</tr>
-</table>
-<sub>GIF from the PC simulator, not real hardware. Your mileage will vary.</sub>
 
 ---
 
@@ -363,19 +190,12 @@ Four ways to go fast on a handheld with a 6 MHz CPU: a raster road, the same roa
 </tr>
 </table>
 
-### [SKI PLANE](https://github.com/underscore42/ski-plane-flight-sim)
-🚧 100% work in progress 🎄 <img src="https://img.shields.io/github/stars/underscore42/ski-plane-flight-sim?style=social" alt="stars" align="absmiddle"> · The stupidest idea. A polygon flight sim. Take a ski plane off from the valley strip under Aoraki/Mount Cook, land uphill on the Tasman Glacier, take off downhill, round the summit. Fuel only at the main strip. Original IP, and I've been on that plane. Laggy, slow, and very ambitious.
 <table>
 <tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ski-plane-flight-sim/main/screenshots/ski-plane.gif" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ski-plane-flight-sim/main/screenshots/climb-out.png" width="150"></td>
-</tr>
-<tr>
-<td><img src="https://raw.githubusercontent.com/underscore42/ski-plane-flight-sim/main/screenshots/glacier-approach.png" width="150"></td>
-<td><img src="https://raw.githubusercontent.com/underscore42/ski-plane-flight-sim/main/screenshots/aoraki.png" width="150"></td>
-</tr>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/ski-plane-flight-sim"><img src="https://raw.githubusercontent.com/underscore42/ski-plane-flight-sim/main/screenshots/ski-plane.gif" width="160" alt="SKI PLANE"></a><br><a href="https://github.com/underscore42/ski-plane-flight-sim"><b>SKI PLANE</b></a> 🚧 🎄<br><img src="https://img.shields.io/github/stars/underscore42/ski-plane-flight-sim?style=social" alt="stars"></td>
+<td width="25%"></td><td width="25%"></td><td width="25%"></td></tr>
 </table>
-<sub>GIF from the PC simulator, not real hardware. Your mileage will vary.</sub>
+<sub>KNS : GPR and SKI PLANE GIFs are from the PC simulator, not real hardware.</sub>
 
 ---
 
