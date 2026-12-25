@@ -80,7 +80,7 @@ Built with the Toshiba TLCS-900H toolchain on the ameliandev NGPC framework, tes
 
 | Genre | Games |
 |---|---|
-| [Arcade](#arcade) | [Asteroids Neo](https://github.com/underscore42/ngpc-asteroids-neo) · [Q*bert](https://github.com/underscore42/ngpc-qbert) · [Frogger](https://github.com/underscore42/ngpc-frogger-neo) · [BLUE PRINT](https://github.com/underscore42/ngpc-blueprint) · [QIX](https://github.com/underscore42/qix) |
+| [Arcade](#arcade) | [Asteroids Neo](https://github.com/underscore42/ngpc-asteroids-neo) · [Q*bert](https://github.com/underscore42/ngpc-qbert) · [Frogger](https://github.com/underscore42/ngpc-frogger-neo) · [BLUE PRINT](https://github.com/underscore42/ngpc-blueprint) · [QIX](https://github.com/underscore42/qix) ·  [Demolition](https://github.com/underscore42/demolition) |
 | [Blockers](#blockers) | [Tutankham](https://github.com/underscore42/ngpc-tutankham) · [Pengu](https://github.com/underscore42/pengu) · [Pengu 2](https://github.com/underscore42/pengu2-okinawa-yume) |
 | [Shoot'em Ups](#shootem-ups) | [R-Type Pocket Trilogy](https://github.com/underscore42/ngpc-rtype-trilogy) · [Last Resort Neo](https://github.com/underscore42/ngpc-last-resort) · [REDXEHT](https://github.com/underscore42/redxeht) 🧪 · [DEEHPLIS](https://github.com/underscore42/deehplis) 🧪 |
 | [Puzzle](#puzzle) | [Super Puzzle Fighter II Turbo](https://github.com/underscore42/ngpc-super-puzzle-fighter-turbo-II-snk-vs-capcom) |
@@ -102,7 +102,7 @@ Built with the Toshiba TLCS-900H toolchain on the ameliandev NGPC framework, tes
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/qix"><img src="https://raw.githubusercontent.com/underscore42/underscore42/main/cards/qix.gif" width="160" alt="QIX"></a><br><a href="https://github.com/underscore42/qix"><b>QIX</b></a><br><img src="https://img.shields.io/github/stars/underscore42/qix?style=social" alt="stars"></td>
-<td width="25%"></td><td width="25%"></td><td width="25%"></td></tr>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/demolition"><img src="https://raw.githubusercontent.com/underscore42/demolition/screenshots/play.gif" width="160" alt="Demolition"></a><br><a href="https://github.com/underscore42/demolition"><b>Demolition</b></a><br><img src="https://img.shields.io/github/stars/underscore42/demolition?style=social" alt="stars"></td><td width="25%"></td><td width="25%"></td></tr>
 </table>
 
 ---
