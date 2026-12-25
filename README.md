@@ -102,7 +102,7 @@ Built with the Toshiba TLCS-900H toolchain on the ameliandev NGPC framework, tes
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/qix"><img src="https://raw.githubusercontent.com/underscore42/underscore42/main/cards/qix.gif" width="160" alt="QIX"></a><br><a href="https://github.com/underscore42/qix"><b>QIX</b></a><br><img src="https://img.shields.io/github/stars/underscore42/qix?style=social" alt="stars"></td>
-<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/demolition"><img src="https://raw.githubusercontent.com/underscore42/demolition/screenshots/play.gif" width="160" alt="Demolition"></a><br><a href="https://github.com/underscore42/demolition"><b>Demolition</b></a><br><img src="https://img.shields.io/github/stars/underscore42/demolition?style=social" alt="stars"></td><td width="25%"></td><td width="25%"></td></tr>
+<td align="center" valign="top" width="25%"><a href="https://github.com/underscore42/demolition"><img src="https://github.com/underscore42/demolition/blob/main/screenshots/play.gif?raw=true" width="160" alt="Demolition"></a><br><a href="https://github.com/underscore42/demolition"><b>Demolition</b></a><br><img src="https://img.shields.io/github/stars/underscore42/demolition?style=social" alt="stars"></td><td width="25%"></td><td width="25%"></td></tr>
 </table>
 
 ---
