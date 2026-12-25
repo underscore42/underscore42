@@ -70,13 +70,7 @@ Built with the Toshiba TLCS-900H toolchain on the ameliandev NGPC framework, tes
 
 ## 🥊 Boxing Day 2026 release
 
-**[Generic Polygon Boxing](https://github.com/underscore42/generic-polygon-boxing)** — a Boxing Day release, cue'd up early. Pre-rendered polygon boxers, side on, four opponents and a belt. Jab, hook, uppercut, block, duck. Pick your weight class and colours.
-
-Plus two shooters, both proofs of concept:
-- **[REDXEHT](https://github.com/underscore42/redxeht)** — a transforming robot and jet with an auto-aim laser. Ten caves and a boss. Read the name backwards.
-- **[DEEHPLIS](https://github.com/underscore42/deehplis)** — a pseudo-3D space shooter. Pick your weapons, twelve stages, Moonlight Sonata. Try the Konami code with red/cyan glasses.
-
-Free ROMs in each repo's `bin` folder.
+**[Generic Polygon Boxing](https://github.com/underscore42/generic-polygon-boxing)** — a Boxing Day release, cue'd up early. Pre-rendered polygon boxers, side on, four opponents and a belt. Jab, hook, uppercut, block, duck. Pick your weight class.
 
 ---
 
@@ -197,7 +191,7 @@ Free ROMs in each repo's `bin` folder.
 
 ---
 
-## Coming Soon
+## Updates, or whatever
 
 > **Update, November 2026.** Sorry for the radio silence, and thanks for the check-ins. I’m all good. Had some troubles, but I’m back at it: everyone’s healthy again, we moved unexpectedly, and I had to rebuild a laptop.
 
